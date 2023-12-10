@@ -8,11 +8,11 @@
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/4b2e59a0-2dbe-4c4c-af3e-f92890edb659)
 
-### Step 3: ``ng new Project Name""``
+### Step 3: ``ng new project_name""``Here project_name 7376222IT161
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/8b1c405c-8509-4e80-a657-fe8bbb21ec60)
 
-### Step 4: 
+### Step 4: ``ng serve``
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/50374ff7-67f0-42ed-8056-90ba4d897b51)
 
