@@ -12,11 +12,9 @@
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/8b1c405c-8509-4e80-a657-fe8bbb21ec60)
 
-### Step 4: Edited the app.omponent.html file in the src folder and ran the program using the above command
+### Step 4: Edited the app.omponent.html file in the src folder and run the program using the command ``ng serve``
 
 ![Screenshot 2023-12-10 211626](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/2fc68619-78da-4cee-9430-8f3985a780b7)
-
-### Step 5: ``ng serve``
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/50374ff7-67f0-42ed-8056-90ba4d897b51)
 
