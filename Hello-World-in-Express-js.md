@@ -1,4 +1,4 @@
-## Creating a package.json file
+## Creating a package.json file using the command ``npm init``
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/a5165433-e1eb-4072-bd35-2749f9097bf8)
 
