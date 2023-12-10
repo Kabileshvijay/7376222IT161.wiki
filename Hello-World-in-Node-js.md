@@ -1,4 +1,4 @@
-# Creating a Js and running it through command ``node index.js`` , index.js is name of the file
+## Creating a Js and running it through command ``node index.js`` , index.js is name of the file
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/5602cbb1-dcef-43ce-abf9-5f31d5af5844)
 
