@@ -1,6 +1,6 @@
 # Starting Angular Project
 
-#Step 1:npm install -g @angular/cli
+# Step 1:npm install -g @angular/cli
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/7bbeb905-f914-43b4-8526-7aa7c833d253)
 
