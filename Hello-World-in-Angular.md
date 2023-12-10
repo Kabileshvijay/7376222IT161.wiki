@@ -1,14 +1,14 @@
 # Starting Angular Project
 
-### Step 1:npm install -g @angular/cli
+### Step 1: ``npm install -g @angular/cli``
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/7bbeb905-f914-43b4-8526-7aa7c833d253)
 
-### Step 2:ng version
+### Step 2: ``ng version``
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/4b2e59a0-2dbe-4c4c-af3e-f92890edb659)
 
-### Step 3: ng new Project Name""
+### Step 3: ``ng new Project Name""``
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/8b1c405c-8509-4e80-a657-fe8bbb21ec60)
 
