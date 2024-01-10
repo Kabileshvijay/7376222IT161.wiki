@@ -18,7 +18,7 @@
 
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/50374ff7-67f0-42ed-8056-90ba4d897b51)
 
-### Output:
+#### Output:
 ![image](https://github.com/Kabileshvijay/7376222IT161/assets/153415977/4ea8cef2-925f-4044-b31d-d1862209ec93)
 
 
